@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Парит</string>
+    <string name="widget_description">Заряд, температура и память поверх обоев</string>
+    <string name="open_battery_settings">Настройки батареи</string>
+    <string name="open_optimization">Оптимизация батареи</string>
+    <string name="optimization_hint">Чтобы виджет обновлялся стабильно, отключите оптимизацию батареи для этого приложения: «Оптимизация батареи» → «Все приложения» → Парит → «Не оптимизировать». На некоторых оболочках (MIUI, One UI) также разрешите автозапуск и работу в фоне.</string>
+    <color name="widget_text">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#FFE6E6E6</color>
+    <color name="widget_shadow">#CC000000</color>
+</resources>
